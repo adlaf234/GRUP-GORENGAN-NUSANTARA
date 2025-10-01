@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Grup WhatsApp - Batik</title>
+<style>
+  body {
+    margin:0;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #8E4B2B 0%, #C94C4C 50%, #F6C85F 100%);
+    color:#333;
+  }
+
+  /* batik motif overlay */
+  .batik {
+    position:fixed;
+    inset:0;
+    background-image:
+      radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08) 0 6%, transparent 7%),
+      radial-gradient(circle at 80% 80%, rgba(0,0,0,0.05) 0 5%, transparent 6%),
+      linear-gradient(45deg, rgba(255,255,255,0.05) 25%, transparent 25%, transparent 75%, rgba(255,255,255,0.05) 75%),
+      linear-gradient(-45deg, rgba(0,0,0,0.04) 25%, transparent 25%, transparent 75%, rgba(0,0,0,0.04) 75%);
+    background-size:200px 200px, 180px 180px, 60px 60px, 60px 60px;
+    opacity:0.7;
+    z-index:0;
+  }
+
+  .card {
+    position:relative;
+    z-index:1;
+    background: rgba(255,255,255,0.9);
+    padding:40px 30px;
+    border-radius:20px;
+    text-align:center;
+    width:340px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+    animation: fadeIn 1s ease;
+  }
+
+  .card img {
+    width:90px;
+    margin-bottom:20px;
+  }
+
+  .card h1 {
+    margin:0 0 10px 0;
+    font-size:22px;
+    color:#8E4B2B;
+  }
+
+  .card p {
+    margin-bottom:25px;
+    color:#555;
+  }
+
+  .join-btn {
+    display:inline-block;
+    padding:14px 24px;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:bold;
+    text-decoration:none;
+    color:white;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    box-shadow:0 5px 15px rgba(18,140,126,0.5);
+    transition:all 0.3s ease;
+  }
+
+  .join-btn:hover {
+    transform: scale(1.05);
+    box-shadow:0 8px 20px rgba(18,140,126,0.7);
+  }
+
+  @keyframes fadeIn {
+    from {opacity:0; transform:translateY(-20px);}
+    to {opacity:1; transform:translateY(0);}
+  }
+</style>
+</head>
+<body>
+  <div class="batik"></div>
+  <div class="card">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp Logo">
+    <h1>Grup GORENGAN</h1>
+    <p>✨ Gabung ke grup pengocok handal✨</p>
+    <a href="https://chat.whatsapp.com/F39cOw0LDBsKMncOXQDTit?mode=ems_copy_t" class="join-btn" target="_blank">Join Grup</a>
+  </div>
+</body>
+</html>
